@@ -1,3 +1,7 @@
+* {
+	font-family: "Open Sans", "Arial", sans-serif;
+}
+
 body {
 	overflow-y: hidden;
 }
@@ -10,4 +14,9 @@ body {
 #map {
 	height: 100vh;
 	overflow-x: hidden;
+}
+
+.warning-count {
+	width: 60px;
+	float: right;
 }

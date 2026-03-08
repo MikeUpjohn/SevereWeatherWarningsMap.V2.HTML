@@ -11,6 +11,11 @@
 <body>
     <input type="hidden" id="MapboxStyle" value="mapbox://styles/mikeupjohn/cm9vtsw2100io01s092fi5ehn">
     <div class="container-fluid bg-dark">
+        <div class="test-site bg-danger p-2 text-center">
+            <span class="text-light">
+                <span class="fw-bold">NB:</span> Site is in testing mode. Warning data is not live.
+            </span>
+        </div>
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <a class="navbar-brand ps-3" href="#offcanvasExample" data-bs-toggle="offcanvas" role="button" aria-controls="offcanvasExample" title="Filter Warnings">
@@ -18,8 +23,8 @@
                 </a>
                 <div class="pe-3 text-light">
                     <span>
-                        <span class="fw-bold">Current Warnings:</span>
-                        <span>1,234</span>
+                        <span class="fw-bold">Current Warnings</span>
+                        <span class="warning-count text-end">1,234</span>
                     </span>
                 </div>
             </div>
@@ -29,24 +34,35 @@
             </div>
         </main>
         <div class="offcanvas offcanvas-start bg-dark text-light" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
-            <div class="offcanvas-header">
-                <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+            <div class="offcanvas-header bg-secondary">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">Warning Filters</h5>
                 <button type="button" class="btn-close btn-close-white text-reset"  data-bs-dismiss="offcanvas" aria-label="Close"></button>
             </div>
             <div class="offcanvas-body">
-                <div>
-                    Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.
+                <div class="pb-3 fst-italic text-secondary">
+                    Toggle warning parameters below
                 </div>
-                <div class="dropdown mt-3">
-                    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown">
-                        Dropdown button
-                    </button>
-                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                        <li><a class="dropdown-item" href="#">Action</a></li>
-                        <li><a class="dropdown-item" href="#">Another action</a></li>
-                        <li><a class="dropdown-item" href="#">Something else here</a></li>
-                    </ul>
+                <div class="form-check pb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="tornado">
+                    <label class="form-check-label" for="tornado">
+                        Tornado Warnings
+                    </label>
                 </div>
+                <div class="form-check pb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="severe-thunderstorm">
+                    <label class="form-check-label" for="severe-thunderstorm">
+                        Severe Thunderstorm Warnings
+                    </label>
+                </div>
+                <div class="form-check pb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="flash-flood">
+                    <label class="form-check-label" for="flash-flood">
+                        Flash Flood Warnings
+                    </label>
+                </div>
+                <!--<div class="pt-2 pb-2 text-center">
+                    <button type="button" class="btn btn-light">Update Map</button>
+                </div>-->
             </div>
         </div>
     </div>

@@ -1,4 +1,13 @@
+body {
+	overflow-y: hidden;
+}
+
 .container-fluid {
 	margin:0px;
 	padding:0px;
+}
+
+#map {
+	height: 100vh;
+	overflow-x: hidden;
 }

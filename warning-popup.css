@@ -1,0 +1,76 @@
+body {
+	padding: 20px;
+}
+
+@font-face {
+	font-family: "Arial Unicode MS";
+	src: url("arial unicode ms.otf");
+}
+
+.mapboxgl-popup {
+	max-width: 400px;
+	opacity: 1;
+	font-family: "Arial Unicode MS", "Times New Roman", sans-serif;
+	margin: 10px;
+}
+
+.mapboxgl-popup-content {
+	pointer-events: auto;
+	border-radius: 5px;
+}
+
+.warning-popup {
+	padding:5px;
+}
+
+.warning-title {
+	font-weight: bold;
+	text-align: center;
+	font-size: 24px;
+}
+
+.headline {
+	font-weight: bold;
+	text-align: center;
+	font-size: 16px;
+}
+
+.area-description, .expiry {
+	font-size: 14px;
+	text-align: center;
+}
+
+.more-information-link {
+	display: block;
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+	color: black;
+}
+
+.more-information-link:hover {
+	text-decoration: none;
+	color: black;
+	text-shadow: 1px 1px 9px #484848;
+}
+
+.flash-flood-warning .mapboxgl-popup-content {
+	background-color: #00FF00;
+	border: 2px solid #00F000;
+}
+
+.flood-warning .mapboxgl-popup-content {
+	background-color: #00FF00;
+	border: 2px solid #00F000;
+}
+
+.severe-thunderstorm-warning .mapboxgl-popup-content {
+	background-color: #FFA500;
+	border: 2px solid #ff9900;
+}
+
+.tornado-warning .mapboxgl-popup-content {
+	background-color: #FF0000;
+	border: 2px solid #c40000;
+}
